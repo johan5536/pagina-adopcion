@@ -1,0 +1,119 @@
+.material-symbols-outlined {
+font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+.paw-print {
+position: fixed;
+pointer-events: none;
+width: 32px;
+height: 32px;
+color: #ff914d;
+opacity: 0.6;
+z-index: 1000;
+animation: fadeOutPaw 1.5s forwards ease-out;
+}
+@keyframes fadeOutPaw {
+0% { transform: scale(0.5); opacity: 0.6; }
+100% { transform: scale(1.2); opacity: 0; }
+}
+.reveal {
+opacity: 0;
+transform: translateY(30px);
+transition: all 0.8s ease-out;
+}
+.reveal.active {
+opacity: 1;
+transform: translateY(0);
+}
+.glass-card {
+background: rgba(255, 255, 255, 0.7);
+backdrop-filter: blur(20px);
+border: 1px solid rgba(255, 255, 255, 0.5);
+box-shadow: 0 12px 32px rgba(255, 145, 77, 0.08);
+}
+.squish-btn:active {
+transform: scale(0.92);
+transition: transform 0.15s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.modal-overlay {
+position: fixed;
+inset: 0;
+background: rgba(0,0,0,0.5);
+backdrop-filter: blur(4px);
+z-index: 100;
+display: none;
+align-items: center;
+justify-content: center;
+padding: 20px;
+}
+.modal-overlay.active {
+display: flex;
+}
+.modal-content {
+max-height: 90vh;
+overflow-y: auto;
+width: 100%;
+max-width: 480px;
+}
+.no-scrollbar::-webkit-scrollbar {
+display: none;
+}
+.no-scrollbar {
+-ms-overflow-style: none;
+scrollbar-width: none;
+}
+.curiosity-popup {
+position: fixed;
+bottom: 100px;
+right: 20px;
+max-width: 320px;
+z-index: 90;
+animation: slideInRight 0.5s ease-out;
+display: none;
+}
+.curiosity-popup.show {
+display: block;
+}
+@keyframes slideInRight {
+from { transform: translateX(120%); opacity: 0; }
+to { transform: translateX(0); opacity: 1; }
+}
+.breed-card {
+transition: all 0.3s ease;
+}
+.breed-card:hover {
+transform: translateY(-4px);
+box-shadow: 0 12px 24px rgba(255, 145, 77, 0.15);
+}
+.result-tab {
+transition: all 0.3s ease;
+cursor: pointer;
+}
+.result-tab.active {
+background: #ff914d;
+color: white;
+}
+.result-tab:not(.active):hover {
+background: #ffdbc9;
+}
+.hidden-section {
+display: none;
+}
+.pulse-dot {
+width: 8px;
+height: 8px;
+background: #22c55e;
+border-radius: 50%;
+display: inline-block;
+animation: pulse 2s infinite;
+}
+@keyframes pulse {
+0%, 100% { opacity: 1; }
+50% { opacity: 0.3; }
+}
+.nav-btn.active-nav {
+color: #9b4500;
+}
+.nav-btn.active-nav span.material-symbols-outlined {
+font-variation-settings: 'FILL' 1;
+}
+</style>
